@@ -24,6 +24,6 @@ let condition= true;
 let result= condition ? "condition is true" : "condition is false";
 console.log(result);    
 
-let temp=50;
+let temp=0;
 let weather= temp>30 ? "very HOt" : temp>20 ? "mild Weather": temp>10 ? "Cool weather": "Normal Weather";
 console.log(weather);
